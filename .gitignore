@@ -33,3 +33,4 @@ backend/uploads/
 # misc
 .DS_Store
 *.tsbuildinfo.env
+.env
