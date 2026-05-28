@@ -48,8 +48,8 @@ Events are published as JSON with `type`, `assignmentId`, and `status`.
 
 Create two services on Render:
 
-- Web service: `npm run build` then `npm run start`
-- Worker service: `npm run build` then `npm run start:worker`
+- Web service: `npm install && npm run build` then `npm run start`
+- Worker service: `npm install && npm run build` then `npm run start:worker`
 
 Set environment variables in both:
 
